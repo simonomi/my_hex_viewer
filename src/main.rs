@@ -5,7 +5,7 @@ use std::io::{stdin, stdout, BufWriter, Read as _, Write};
 const fn character_for_byte(byte: u8) -> char {
 	match byte {
 		b'\0' => '⋄',
-		b'\t' => '␣',
+		b'\t' => '→',
 		b'\n' => '⏎',
 		b'\r' => '␍',
 		b' ' => ' ',
